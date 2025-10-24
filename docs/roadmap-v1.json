@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "hitos": [
+    {
+      "id": "H1",
+      "nombre": "Infraestructura y Auth",
+      "semanas": 3,
+      "inicio": "2025-11-01",
+      "fin": "2025-11-21",
+      "alcance": ["Autenticación real (email/SSO)", "Base de datos Postgres", "CRUDs persistentes", "Email básico"],
+      "riesgos": ["Disponibilidad de DB", "Configuración SSO"],
+      "mitigacion": ["Usar Vercel Postgres", "Documentar SSO providers"]
+    },
+    {
+      "id": "H2",
+      "nombre": "Membresías y Pagos",
+      "semanas": 2,
+      "inicio": "2025-11-24",
+      "fin": "2025-12-05",
+      "alcance": ["Planes y renovaciones", "Integración Stripe", "Facturación", "Recibos"],
+      "riesgos": ["Aprobación de compliance"],
+      "mitigacion": ["Feature flags para canary release"]
+    },
+    {
+      "id": "H3",
+      "nombre": "Eventos y Tickets",
+      "semanas": 2,
+      "inicio": "2025-12-08",
+      "fin": "2025-12-19",
+      "alcance": ["Registro real de eventos", "Gestión de cupos", "Comprobantes", "Integración Calendario"],
+      "riesgos": ["Capacidad de eventos"],
+      "mitigacion": ["Validar cupos en tiempo real"]
+    },
+    {
+      "id": "H4",
+      "nombre": "Métricas y Reportes",
+      "semanas": 2,
+      "inicio": "2025-12-22",
+      "fin": "2026-01-02",
+      "alcance": ["Dashboard KPI", "Exportaciones CSV/PDF", "Auditoría", "Analytics"],
+      "riesgos": ["Performance de reportes"],
+      "mitigacion": ["Caché de métricas"]
+    },
+    {
+      "id": "H5",
+      "nombre": "SEO/i18n/Optimización",
+      "semanas": 1,
+      "inicio": "2026-01-05",
+      "fin": "2026-01-09",
+      "alcance": ["SEO técnico", "Internacionalización EN", "Performance", "CDN"],
+      "riesgos": ["Tiempo limitado"],
+      "mitigacion": ["Priorizar SEO sobre i18n si es necesario"]
+    }
+  ]
+}

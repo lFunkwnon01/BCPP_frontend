@@ -1,0 +1,48 @@
+{
+  "feedback_session": {
+    "date": "2025-10-23",
+    "stakeholders": ["CEO", "Product Manager", "Marketing Lead"],
+    "observations": [
+      {
+        "id": "OBS-001",
+        "area": "Flujo de Afiliación",
+        "descripcion": "El formulario de afiliación es muy largo, considerar reducir a 3 pasos",
+        "prioridad": "P1",
+        "impacto": "Alto - Afecta tasa de conversión",
+        "esfuerzo": "Medio - 2-3 días",
+        "estado": "pendiente",
+        "responsable": "Product Team"
+      },
+      {
+        "id": "OBS-002",
+        "area": "Directorio de Socios",
+        "descripcion": "Agregar filtro por ubicación geográfica (Lima, Provincias, UK)",
+        "prioridad": "P1",
+        "impacto": "Medio - Mejora UX",
+        "esfuerzo": "Bajo - 1 día",
+        "estado": "pendiente",
+        "responsable": "Frontend Team"
+      },
+      {
+        "id": "OBS-003",
+        "area": "Comparativa de Planes",
+        "descripcion": "Definir beneficios finales por tier (Premium Plus, Premium, Institucional)",
+        "prioridad": "P0",
+        "impacto": "Crítico - Bloquea V1",
+        "esfuerzo": "Alto - Requiere aprobación legal",
+        "estado": "pendiente",
+        "responsable": "Legal + Product"
+      },
+      {
+        "id": "OBS-004",
+        "area": "Copy y Branding",
+        "descripcion": "Ajustar tono a más ejecutivo y menos casual",
+        "prioridad": "P2",
+        "impacto": "Bajo - Mejora percepción",
+        "esfuerzo": "Bajo - 1 día",
+        "estado": "pendiente",
+        "responsable": "Marketing"
+      }
+    ]
+  }
+}

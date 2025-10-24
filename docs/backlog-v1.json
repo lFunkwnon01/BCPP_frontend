@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "epicas": [
+    {
+      "id": "E1",
+      "nombre": "Autenticación Real y Autorización",
+      "descripcion": "Implementar autenticación con email/SSO y autorización por roles",
+      "historias": [
+        {
+          "id": "US-001",
+          "titulo": "Implementar login con email y contraseña",
+          "criterios": ["Email validado", "Contraseña hasheada", "Sesión persistente"],
+          "puntos": 5,
+          "dependencias": []
+        },
+        {
+          "id": "US-002",
+          "titulo": "Implementar roles (admin, miembro, staff)",
+          "criterios": ["Roles asignables", "Permisos por rol", "Middleware de protección"],
+          "puntos": 8,
+          "dependencias": ["US-001"]
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "nombre": "Persistencia con Base de Datos",
+      "descripcion": "Configurar Postgres y ORM (Prisma) para persistencia",
+      "historias": [
+        {
+          "id": "US-003",
+          "titulo": "Configurar Postgres y Prisma",
+          "criterios": ["DB conectada", "Schema definido", "Migraciones funcionando"],
+          "puntos": 5,
+          "dependencias": []
+        },
+        {
+          "id": "US-004",
+          "titulo": "Implementar CRUDs persistentes para socios",
+          "criterios": ["Create, Read, Update, Delete", "Validaciones", "Auditoría"],
+          "puntos": 8,
+          "dependencias": ["US-003"]
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "nombre": "Email Transaccional",
+      "descripcion": "Configurar servicio de email para notificaciones",
+      "historias": [
+        {
+          "id": "US-005",
+          "titulo": "Integrar SendGrid o similar",
+          "criterios": ["API configurada", "Templates creados", "Logs de envío"],
+          "puntos": 3,
+          "dependencias": []
+        }
+      ]
+    }
+  ]
+}
